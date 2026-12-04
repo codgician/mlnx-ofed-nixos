@@ -34,10 +34,10 @@ stdenv.mkDerivation (finalAttrs: {
   ''
   # Linux 6.18.57 backported the sockaddr_unsized kernel_bind() signature but
   # kept kernel_connect() on sockaddr, so the HAVE_SOCKADDR_UNSIZED compat probe
-  # (which requires both) misses it.
+  # (which requires both) misses it. 6.18.61 reverted the backport.
   +
     lib.optionalString
-      (lib.versionAtLeast kernelVersion "6.18.57" && lib.versionOlder kernelVersion "6.19")
+      (lib.versionAtLeast kernelVersion "6.18.57" && lib.versionOlder kernelVersion "6.18.61")
       ''
         patch -p1 < ${./kernel-bind-sockaddr-unsized.patch}
       '';
