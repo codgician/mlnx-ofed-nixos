@@ -1,5 +1,6 @@
 {
   lib,
+  pandoc,
   rdma-core,
   mkUnpackScript,
   mlnx-ofed-src,
@@ -14,6 +15,9 @@ rdma-core.overrideAttrs (oldAttrs: {
 
   # Remove patches that may not apply to MLNX version
   patches = [ ];
+
+  # The MLNX tarball lacks the pre-built man pages of upstream release tarballs
+  nativeBuildInputs = oldAttrs.nativeBuildInputs ++ [ pandoc ];
 
   cmakeFlags =
     builtins.filter (flag: !(lib.hasPrefix "-DSYSUSERS_DIR=" flag)) oldAttrs.cmakeFlags
