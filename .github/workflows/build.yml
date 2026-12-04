@@ -32,7 +32,7 @@ jobs:
   build-regular:
     strategy:
       matrix:
-        os: [ubuntu-24.04, ubuntu-24.04-arm]
+        os: [ubuntu-26.04, ubuntu-26.04-arm]
       fail-fast: false
     runs-on: ${{ matrix.os }}
     steps:
@@ -71,7 +71,7 @@ jobs:
     needs: [matrix, build-regular]
     strategy:
       matrix:
-        os: [ubuntu-24.04, ubuntu-24.04-arm]
+        os: [ubuntu-26.04, ubuntu-26.04-arm]
         kernel: ${{ fromJson(needs.matrix.outputs.kernels) }}
       fail-fast: false
     runs-on: ${{ matrix.os }}
