@@ -1,5 +1,5 @@
 {
-  "version": "3.6.1-016000",
-  "url": "https://linux.mellanox.com/public/repo/doca/3.6.1-4.17.1-14174/SOURCES/mlnx_ofed/MLNX_OFED_SRC-debian-3.6.1-016000.tgz",
-  "sha256": "sha256-iAmgtG0KEz0Y3epnnWfBqlXqZoat5LOMsVPjLlCQkZU="
+  "version": "3.6.1-019000",
+  "url": "https://linux.mellanox.com/public/repo/doca/3.6.1-019000/SOURCES/mlnx_ofed/MLNX_OFED_SRC-debian-3.6.1-019000.tgz",
+  "sha256": "sha256-G9phje5ppZl4igIn2LgJ/2WNj0tQa7RtFVgV8ov5U0U="
 }
